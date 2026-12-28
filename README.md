@@ -18,6 +18,7 @@
 ## 📑 Table of Contents
 
 - [Overview](#-overview)
+- [Download Project Excel File](#-download-project-excel-file)
 - [Refreshing the Data](#-refreshing-the-data)
 - [Key Features](#-key-features)
 - [Dashboard Preview](#%EF%B8%8F-dashboard-preview)
@@ -60,6 +61,25 @@ It is built on **theLook eCommerce**, a public dataset in Google BigQuery that i
 | 📑 **Report sheets** | Daily, Weekly, Monthly, Targets, Pending, Exceptions, Pivot, Dashboard, Checks |
 | ✅ **Reconciliation checks** | 7 of 7 pass |
 | 📅 **Report date** | 19 Dec 2026 (latest order date in the data) |
+
+---
+
+## 📥 Download Project Excel File
+
+The Excel workbook is too large to keep in this repository, so it is shared through Google Drive.
+
+👉 **[Download MIS_Excel_Project.xlsx from Google Drive](https://docs.google.com/spreadsheets/d/14fYjeeJlAZNJFS6HIqRQcTXxfqfuyAh0/edit?usp=sharing&ouid=103795077483112048512&rtpof=true&sd=true)**
+
+| Detail | Information |
+|---|---|
+| File name | `MIS_Excel_Project.xlsx` |
+| Data snapshot | 19 Dec 2026 |
+| Recommended app | Microsoft Excel (Office 365), for dynamic array formulas |
+
+**How to download and open**
+1. Click the link above.
+2. Click the **Download** icon on the Google Drive page.
+3. Open the file in Excel. If Excel shows Protected View, click **Enable Editing**.
 
 ---
 
