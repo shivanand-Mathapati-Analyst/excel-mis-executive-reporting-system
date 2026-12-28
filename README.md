@@ -5,10 +5,13 @@
 ### End-to-end daily, weekly & monthly MIS reporting, target tracking, pending-order ageing and exception reporting built in Microsoft Excel on a continuously updated BigQuery eCommerce dataset — also built in **Power BI**
 
 [![Tool](https://img.shields.io/badge/Tool-Microsoft%20Excel%20(Office%20365)-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](#-excel-mis-system)
+[![Source](https://img.shields.io/badge/Source-Google%20BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)](#-data-source)
 [![Reconciliation](https://img.shields.io/badge/Reconciliation-7%20of%207%20PASS-2E9E5B?style=for-the-badge)](#-validation)
 [![Power BI](https://img.shields.io/badge/Also%20built%20in-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](#-power-bi-version)
 [![Status](https://img.shields.io/badge/Status-Excel%20%2B%20Power%20BI%20Complete-success?style=for-the-badge)](#)
 
+
+</div>
 
 ---
 
@@ -41,7 +44,7 @@
 
 ## 📌 Overview
 
-This project is a **9-sheet Excel MIS reporting system** that simulates the day-to-day responsibilities of an **MIS Executive**: pulling data from a cloud warehouse, cleaning and modelling it, calculating KPIs, producing daily / weekly / monthly reports, tracking performance against targets, chasing pending orders and surfacing exceptions for management.
+This project is a **9+ sheet Excel MIS reporting system** that simulates the day-to-day responsibilities of an **MIS Executive**: pulling data from a cloud warehouse, cleaning and modelling it, calculating KPIs, producing daily / weekly / monthly reports, tracking performance against targets, chasing pending orders and surfacing exceptions for management.
 
 It is built on **theLook eCommerce**, a public dataset in Google BigQuery that is refreshed regularly. It is a **synthetic** dataset (a fictional online clothing retailer provided by the Looker team for practitioner testing), so the numbers illustrate reporting design and not real business results.
 
@@ -62,16 +65,27 @@ It is built on **theLook eCommerce**, a public dataset in Google BigQuery that i
 
 ## 🔄 Refreshing the Data
 
-Excel has no native BigQuery connector, so the workflow is semi-automated: export, drop the files, refresh.
+The MIS Reporting System uses a **semi-automated refresh workflow**. BigQuery handles data extraction and SQL transformations, while Excel Power Query imports and refreshes the exported CSV files.
 
 | Step | Action |
 |---|---|
-| 1 | Re-run the three BigQuery queries and save the CSVs into the `data` folder, replacing the old files |
-| 2 | In Excel, click **Data → Refresh All**. Power Query reloads the three tables |
-| 3 | `Report_Date` moves to the latest order date, so every report, trend and ageing bucket follows |
-| 4 | Open **Checks** and confirm it still shows **ALL PASS** before using the numbers |
+| 1 | Execute the three predefined BigQuery SQL queries to retrieve the latest data. |
+| 2 | Export the query results as CSV files and replace the corresponding files in the project's `data` folder. Keep the original filenames and folder structure unchanged. |
+| 3 | Open the Excel MIS workbook and select **Data → Refresh All**. Power Query reloads the updated CSV files and applies the existing transformation steps. |
+| 4 | The `Report_Date` is dynamically calculated using `MAX(order_date)` from the refreshed dataset, ensuring that reporting periods are based on the latest available order date. |
+| 5 | Review the **Checks** sheet and verify that all validation checks display **ALL PASS** before distributing or using the reports. |
 
-`Report_Date` is set from `MAX(order_date)`, not `TODAY()`, so the reports always describe the newest data loaded and never an empty "today".
+### Dynamic Reporting Logic
+
+`Report_Date` is derived from the maximum available `order_date`, rather than `TODAY()`.
+
+This ensures that the reporting system reflects the latest available business data, even when the dataset has not been updated for the current calendar day.
+
+### Refresh Dependency
+
+**BigQuery SQL → CSV Exports → Excel Power Query → MIS Reports → Validation Checks**
+
+*Note: Data extraction from BigQuery requires manual execution and CSV replacement. Refreshing the Excel workbook updates the reports using the newly exported files.*
 
 ---
 
@@ -138,6 +152,7 @@ Seven reconciliations between the reports and the source data, ending in a singl
 
 <img src="images/checks.png" alt="Checks" width="100%">
 
+
 ---
 
 ## 🔌 Power BI Version
@@ -148,14 +163,14 @@ Before the Excel build, the same project was completed in **Power BI**, connecte
 |---|---|---|
 | **Data source** | Google BigQuery connector (Import mode) | CSV exports from BigQuery, loaded with Power Query |
 | **Logic** | 35+ DAX measures | `SUMIFS`, `COUNTIFS`, `XLOOKUP`, dynamic arrays |
-| **Pages / sheets** | 7 report pages | 9 sheets |
-| **Interactivity** | Slicers, page navigator, What-if parameter | Month dropdown, slicers, timeline, input cells |
+| **Pages / sheets** | 7 report pages | 9+ sheets |
+| **Interactivity** | Slicers, page navigator | Month dropdown, slicers, timeline, input cells |
 | **Refresh** | Home → Refresh | Replace the 3 CSVs, then Data → Refresh All |
 | **Latest day** | Calendar and ageing follow `TODAY()` / `UTCNOW()` | `Report_Date` follows `MAX(order_date)` |
 | **Validation** | Matched against a direct BigQuery query | A Checks sheet with 7 reconciliations |
 | **Link** | 🔗 *\[Add Power BI project link here\]* | You are here |
 
-> The two versions were exported at different times (Power BI snapshot 19 Nov, Excel snapshot 19 Dec), and item statuses in the source change over time, so row counts and totals differ slightly. The business rules and KPI definitions are the same.
+> The two versions were exported at different times (Power BI snapshot latest, Excel snapshot 19 Dec), and item statuses in the source change over time, so row counts and totals differ slightly. The business rules and KPI definitions are the same.
 
 ---
 
@@ -196,7 +211,6 @@ LEFT JOIN `bigquery-public-data.thelook_ecommerce.inventory_items` AS inv
 
 ## 🗃️ Data Model
 
-A small star-style model: `order_items` is the fact table, and `products` and `distribution_centers` are the dimensions looked up from it.
 
 | Table | Type | Rows | Description |
 |---|---|---:|---|
@@ -383,20 +397,17 @@ MIS-Executive-Reporting-System-Excel/
 │   └── distribution_centers.csv
 ├── excel/
 │   └── MIS_Excel_Project.xlsx          # Excel workbook
-├── sql/
-│   └── export_queries.sql              # BigQuery export queries (with cost join)
-├── images/                             # (or 05_Screenshots)
-│   ├── 01_dashboard.png
-│   ├── 02_daily_mis.png
-│   ├── 03_weekly_mis.png
-│   ├── 04_monthly_mis.png
-│   ├── 05_targets.png
-│   ├── 06_pending_mis.png
-│   ├── 07_exceptions.png
-│   ├── 08_pivot.png
-│   └── 09_checks.png
-├── documentation/
-│   └── MIS_Excel_Playbook.docx         # step-by-step playbook
+├── images/                             
+│   ├── dashboard01.png
+│   ├── dashboard02.png
+│   ├── daily_mis.png
+│   ├── weekly_mis.png
+│   ├── monthly_mis.png
+│   ├── target_vs_actual.png
+│   ├── pending_orders.png
+│   ├── exceptions_reports.png
+│   ├── pivot.png
+│   └── checks.png
 └── README.md
 ```
 
@@ -517,13 +528,6 @@ These are suggested actions based on the findings. Targets, SLA days and thresho
 - The date inconsistencies have not been traced to a root cause
 - Excel handles this volume (180K rows) well, but would need Power Pivot or a database beyond a few million rows
 
-**Roadmap**
-- Add a **Power Pivot data model** with DAX measures to reduce formula load
-- Automate the export and refresh (Power Automate or a scheduled script)
-- Add a deliberately messy dispatch file to practise `TEXTSPLIT`, Text to Columns and Remove Duplicates
-- Add mapping sheets (region, owner, incentive slab) and an employee or branch performance report
-- Publish the Power BI version to the service with a **scheduled daily refresh**
-
 ---
 
 ## 🔗 Related Projects
@@ -532,7 +536,7 @@ These are suggested actions based on the findings. Targets, SLA days and thresho
 
 | Project | Tool | Link |
 |---|---|---|
-| 📊 MIS Executive Reporting System | Power BI | *\[Add link here\]* |
+| 📊 MIS Executive Reporting System | Power BI |  |
 | 📗 MIS Executive Reporting System | Excel | You are here |
 
 ### 📦 Superstore Sales Analysis: Sample Superstore dataset
@@ -561,11 +565,10 @@ These are suggested actions based on the findings. Targets, SLA days and thresho
 
 ## 👤 Author
 
-**Shivanand S. Mathapati**
+**Shivanand S Mathapati**
 
-- 🌐 Portfolio: [shivanand-mathapati.vercel.app](https://shivanand-mathapati.vercel.app)
-- 💼 LinkedIn: *add link*
-- ✉️ Email: plotforge64@gmail.com
+- 💼 LinkedIn: [shivanand-s-mathapati](https://www.linkedin.com/in/shivanand-s-mathapati/)
+- ✉️ Email: shivanandmathapati350@gmail.com
 - 🐙 GitHub: [shivanand-Mathapati-Analyst](https://github.com/shivanand-Mathapati-Analyst)
 
 ---
