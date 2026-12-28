@@ -96,47 +96,47 @@ Excel has no native BigQuery connector, so the workflow is semi-automated: expor
 ### 1️⃣ Daily MIS
 Single-day flash report: Net Revenue, items, orders, Avg Order Value, day-over-day growth, cancellation rate and pending items; a 30-day revenue trend; Net Revenue by category and distribution centre; items by status; Top 5 products.
 
-<img src="05_Screenshots/02_daily_mis.png" alt="Daily MIS" width="100%">
+<img src="images/daily_mis.png" alt="Daily MIS" width="100%">
 
 ### 2️⃣ Weekly MIS
 Last complete Monday-to-Sunday week against the previous week, with week-over-week growth, cancellation and return rates, and a 12-week trend.
 
-<img src="05_Screenshots/03_weekly_mis.png" alt="Weekly MIS" width="100%">
+<img src="images/weekly_mis.png" alt="Weekly MIS" width="100%">
 
 ### 3️⃣ Monthly MIS
 Month dropdown with Net Revenue, gross margin %, MoM and YoY growth, and a 12-month trend. The selected month is highlighted in the table.
 
-<img src="05_Screenshots/04_monthly_mis.png" alt="Monthly MIS" width="100%">
+<img src="images/monthly_mis.png" alt="Monthly MIS" width="100%">
 
 ### 4️⃣ Targets
 Net Revenue vs Target for 12 months, Target Achievement % by category and distribution centre, with red / amber / green rules. Target growth is adjustable in one cell.
 
-<img src="05_Screenshots/05_targets.png" alt="Targets" width="100%">
+<img src="images/target_vs_actual.png" alt="Targets" width="100%">
 
 ### 5️⃣ Pending MIS
 Operations view of items still in Processing: ageing buckets, pending items by category and distribution centre, and the 10 oldest pending items.
 
-<img src="05_Screenshots/06_pending_mis.png" alt="Pending MIS" width="100%">
+<img src="images/pending_orders.png" alt="Pending MIS" width="100%">
 
 ### 6️⃣ Exceptions
 Exception-first sheet: categories above the cancellation / return threshold, data-integrity counts for date errors, and items sold below cost.
 
-<img src="05_Screenshots/07_exceptions.png" alt="Exceptions" width="100%">
+<img src="images/exceptions_report.png" alt="Exceptions" width="100%">
 
 ### 7️⃣ Pivot, Slicers & Timeline
 Net Revenue by category with status and distribution-centre slicers and a date timeline for quick ad-hoc slicing.
 
-<img src="05_Screenshots/08_pivot.png" alt="Pivot" width="100%">
+<img src="images/pivot.png" alt="Pivot" width="100%">
 
 ### 8️⃣ Dashboard
-One-page executive view: six headline KPI cards, Net Revenue vs Target for 12 months, category and distribution-centre splits, order status mix and top products.
+One-page executive view: six headline KPI cards, Net Revenue vs Target for selected months, category and distribution-centre splits, order status mix and top products.
 
-<img src="05_Screenshots/01_dashboard.png" alt="Executive Dashboard" width="100%">
+<img src="images/dashboard01.png" alt="Executive Dashboard" width="100%">
 
 ### 9️⃣ Checks
 Seven reconciliations between the reports and the source data, ending in a single **ALL PASS** flag.
 
-<img src="05_Screenshots/09_checks.png" alt="Checks" width="100%">
+<img src="images/checks.png" alt="Checks" width="100%">
 
 ---
 
