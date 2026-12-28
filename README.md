@@ -6,9 +6,6 @@
 
 [![Tool](https://img.shields.io/badge/Tool-Microsoft%20Excel%20(Office%20365)-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](#-excel-mis-system)
 [![Power Query](https://img.shields.io/badge/Power%20Query-ETL-0F9D8A?style=for-the-badge)](#-etl--data-cleaning)
-[![Formulas](https://img.shields.io/badge/Formulas-SUMIFS%20%7C%20XLOOKUP%20%7C%20Dynamic%20Arrays-1F3A5F?style=for-the-badge)](#-excel-formulas)
-[![Source](https://img.shields.io/badge/Source-Google%20BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)](#-data-source)
-[![Data Model](https://img.shields.io/badge/Data%20Model-1%20Fact%20%2B%202%20Dimensions-blue?style=for-the-badge)](#%EF%B8%8F-data-model)
 [![Reconciliation](https://img.shields.io/badge/Reconciliation-7%20of%207%20PASS-2E9E5B?style=for-the-badge)](#-validation)
 [![Power BI](https://img.shields.io/badge/Also%20built%20in-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](#-power-bi-version)
 [![Status](https://img.shields.io/badge/Status-Excel%20%2B%20Power%20BI%20Complete-success?style=for-the-badge)](#)
