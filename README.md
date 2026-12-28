@@ -451,7 +451,7 @@ The workbook answers this with a daily flash, weekly and monthly reviews, a targ
 - **Weekly:** the last complete week (7–13 Dec) delivered **$154,526**, up **62.3%** week on week, with an average order value of $71.34
 - **Order mix:** that week had a **15.6%** cancellation rate and a **15.1%** return rate
 - **Pending backlog:** **36,450** items are in Processing, worth **$2.16M**; **22,045 (about 60%) have been Processing for over a year**
-- **Top performers:** Memphis TN is the top distribution centre ($1,066,345) and Outerwear & Coats is the top category ($967,815)
+- **Top performers:** Houston TX is top ($1,139,159) distribution centre and Outerwear & Coats is the top category ($967,815)
 - **Category exceptions:** at a 16% threshold, **1 category** is above on cancellations (Sleep & Lounge) and **4 categories** are above on returns
 - **Data integrity:** **35,544 items (19.66%)** have a date error, and **no item** was sold below its cost
 
