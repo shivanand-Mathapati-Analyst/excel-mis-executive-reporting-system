@@ -91,7 +91,7 @@ This ensures that the reporting system reflects the latest available business da
 
 ## ✨ Key Features
 
-- **9 report sheets**: Daily, Weekly, Monthly, Targets, Pending, Exceptions, Pivot, Dashboard and Checks
+- **9+ report sheets**: Daily, Weekly, Monthly, Targets, Pending, Exceptions, Pivot, Dashboard and Checks
 - **One source table**: every report reads from the same `order_items` table, so the reports cannot disagree with each other
 - **20 KPIs**: net revenue, items, orders, AOV, DoD / WoW / MoM / YoY growth, cancellation and return rates, gross margin, target achievement, pending and SLA measures
 - **Target engine**: no targets exist in the data, so targets are generated as last year's revenue × (1 + growth), with the growth rate in a single input cell
@@ -107,45 +107,45 @@ This ensures that the reporting system reflects the latest available business da
 
 ## 🖥️ Dashboard Preview
 
-### 1️⃣ Daily MIS
+### 1️⃣ Dashboard
+One-page executive view: six headline KPI cards, Net Revenue vs Target for selected months, category and distribution-centre splits, order status mix.
+
+<img src="images/dashboard01.png" alt="Executive Dashboard" width="100%">
+
+### 2️⃣ Daily MIS
 Single-day flash report: Net Revenue, items, orders, Avg Order Value, day-over-day growth, cancellation rate and pending items; a 30-day revenue trend; Net Revenue by category and distribution centre; items by status; Top 5 products.
 
 <img src="images/daily_mis.png" alt="Daily MIS" width="100%">
 
-### 2️⃣ Weekly MIS
+### 3️⃣ Weekly MIS
 Last complete Monday-to-Sunday week against the previous week, with week-over-week growth, cancellation and return rates, and a 12-week trend.
 
 <img src="images/weekly_mis.png" alt="Weekly MIS" width="100%">
 
-### 3️⃣ Monthly MIS
+### 4️⃣ Monthly MIS
 Month dropdown with Net Revenue, gross margin %, MoM and YoY growth, and a 12-month trend. The selected month is highlighted in the table.
 
 <img src="images/monthly_mis.png" alt="Monthly MIS" width="100%">
 
-### 4️⃣ Targets
+### 5️⃣ Targets
 Net Revenue vs Target for 12 months, Target Achievement % by category and distribution centre, with red / amber / green rules. Target growth is adjustable in one cell.
 
 <img src="images/target_vs_actual.png" alt="Targets" width="100%">
 
-### 5️⃣ Pending MIS
+### 6️⃣ Pending MIS
 Operations view of items still in Processing: ageing buckets, pending items by category and distribution centre, and the 10 oldest pending items.
 
 <img src="images/pending_orders.png" alt="Pending MIS" width="100%">
 
-### 6️⃣ Exceptions
+### 7️⃣ Exceptions
 Exception-first sheet: categories above the cancellation / return threshold, data-integrity counts for date errors, and items sold below cost.
 
 <img src="images/exceptions_report.png" alt="Exceptions" width="100%">
 
-### 7️⃣ Pivot, Slicers & Timeline
+### 8️⃣ Pivot, Slicers & Timeline
 Net Revenue by category with status and distribution-centre slicers and a date timeline for quick ad-hoc slicing.
 
 <img src="images/pivot.png" alt="Pivot" width="100%">
-
-### 8️⃣ Dashboard
-One-page executive view: six headline KPI cards, Net Revenue vs Target for selected months, category and distribution-centre splits, order status mix and top products.
-
-<img src="images/dashboard01.png" alt="Executive Dashboard" width="100%">
 
 ### 9️⃣ Checks
 Seven reconciliations between the reports and the source data, ending in a single **ALL PASS** flag.
