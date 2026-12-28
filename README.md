@@ -518,7 +518,7 @@ These are suggested actions based on the findings. Targets, SLA days and thresho
 
 ---
 
-## 🚧 Limitations & Roadmap
+## 🚧 Limitations
 
 **Limitations**
 - Synthetic data: absolute values are not real business results
