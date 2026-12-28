@@ -5,16 +5,10 @@
 ### End-to-end daily, weekly & monthly MIS reporting, target tracking, pending-order ageing and exception reporting built in Microsoft Excel on a continuously updated BigQuery eCommerce dataset — also built in **Power BI**
 
 [![Tool](https://img.shields.io/badge/Tool-Microsoft%20Excel%20(Office%20365)-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](#-excel-mis-system)
-[![Power Query](https://img.shields.io/badge/Power%20Query-ETL-0F9D8A?style=for-the-badge)](#-etl--data-cleaning)
 [![Reconciliation](https://img.shields.io/badge/Reconciliation-7%20of%207%20PASS-2E9E5B?style=for-the-badge)](#-validation)
 [![Power BI](https://img.shields.io/badge/Also%20built%20in-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](#-power-bi-version)
 [![Status](https://img.shields.io/badge/Status-Excel%20%2B%20Power%20BI%20Complete-success?style=for-the-badge)](#)
 
-<br>
-
-<img src="05_Screenshots/01_dashboard.png" alt="Dashboard Preview" width="100%">
-
-</div>
 
 ---
 
@@ -51,7 +45,6 @@ This project is a **9-sheet Excel MIS reporting system** that simulates the day-
 
 It is built on **theLook eCommerce**, a public dataset in Google BigQuery that is refreshed regularly. It is a **synthetic** dataset (a fictional online clothing retailer provided by the Looker team for practitioner testing), so the numbers illustrate reporting design and not real business results.
 
-The system was built **twice, in two tools.** The **Power BI version** came first, and this **Excel version** rebuilds it from scratch, with every step written into a playbook for revision and interviews. Every report reconciles with the source data on a **Checks** sheet, so a wrong total shows up as a FAIL, not as a surprise in a management meeting.
 
 | | |
 |---|---|
