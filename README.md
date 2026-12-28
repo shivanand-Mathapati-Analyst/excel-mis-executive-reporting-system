@@ -8,7 +8,7 @@
 [![Source](https://img.shields.io/badge/Source-Google%20BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)](#-data-source)
 [![Reconciliation](https://img.shields.io/badge/Reconciliation-7%20of%207%20PASS-2E9E5B?style=for-the-badge)](#-validation)
 [![Power BI](https://img.shields.io/badge/Also%20built%20in-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](#-power-bi-version)
-[![Status](https://img.shields.io/badge/Status-Excel%20%2B%20Power%20BI%20Complete-success?style=for-the-badge)](#)
+[![Status](https://img.shields.io/badge/Status-Complete-success?style=for-the-badge)](#)
 
 
 </div>
