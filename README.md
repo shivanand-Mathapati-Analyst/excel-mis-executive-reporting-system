@@ -68,7 +68,7 @@ It is built on **theLook eCommerce**, a public dataset in Google BigQuery that i
 
 The Excel workbook is too large to keep in this repository, so it is shared through Google Drive.
 
-👉 **[Download MIS_Excel_Project.xlsx from Google Drive](https://docs.google.com/spreadsheets/d/14fYjeeJlAZNJFS6HIqRQcTXxfqfuyAh0/edit?usp=sharing&ouid=103795077483112048512&rtpof=true&sd=true)**
+👉 **[Download .xlsx file](https://docs.google.com/spreadsheets/d/14fYjeeJlAZNJFS6HIqRQcTXxfqfuyAh0/edit?usp=sharing&ouid=103795077483112048512&rtpof=true&sd=true)**
 
 | Detail | Information |
 |---|---|
