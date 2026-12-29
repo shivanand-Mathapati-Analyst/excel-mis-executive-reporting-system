@@ -179,7 +179,7 @@ Seven reconciliations between the reports and the source data, ending in a singl
 
 Before the Excel build, the same project was completed in **Power BI**, connected to BigQuery. It answers the same business questions with a different tool, which makes it easy to compare how each one handles reporting.
 
-| | **Power BI version** | **Excel version (this repo)** |
+| | **Power BI version** | **Excel version** |
 |---|---|---|
 | **Data source** | Google BigQuery connector (Import mode) | CSV exports from BigQuery, loaded with Power Query |
 | **Logic** | 35+ DAX measures | `SUMIFS`, `COUNTIFS`, `XLOOKUP`, dynamic arrays |
@@ -188,7 +188,7 @@ Before the Excel build, the same project was completed in **Power BI**, connecte
 | **Refresh** | Home → Refresh | Replace the 3 CSVs, then Data → Refresh All |
 | **Latest day** | Calendar and ageing follow `TODAY()` / `UTCNOW()` | `Report_Date` follows `MAX(order_date)` |
 | **Validation** | Matched against a direct BigQuery query | A Checks sheet with 7 reconciliations |
-| **Link** | 🔗 *\[Add Power BI project link here\]* | You are here |
+| **Link** | 🔗 [[powerbi-mis-executive-reporting-system]](https://github.com/shivanand-Mathapati-Analyst/powerbi-mis-executive-reporting-system) | You are here |
 
 > The two versions were exported at different times (Power BI snapshot latest, Excel snapshot 19 Dec), and item statuses in the source change over time, so row counts and totals differ slightly. The business rules and KPI definitions are the same.
 
