@@ -556,7 +556,7 @@ These are suggested actions based on the findings. Targets, SLA days and thresho
 
 | Project | Tool | Link |
 |---|---|---|
-| 📊 MIS Executive Reporting System | Power BI |  |
+| 📊 MIS Executive Reporting System | Power BI | [powerbi-mis-executive-reporting-system](https://github.com/shivanand-Mathapati-Analyst/powerbi-mis-executive-reporting-system) |
 | 📗 MIS Executive Reporting System | Excel | You are here |
 
 ### 📦 Superstore Sales Analysis: Sample Superstore dataset
